@@ -16,7 +16,7 @@ require (
 	github.com/gorilla/rpc v1.2.1
 	github.com/hashicorp/go-version v1.8.0
 	github.com/klauspost/compress v1.20.3
-	github.com/mattn/go-isatty v0.0.21
+	github.com/mattn/go-isatty v0.0.24
 	github.com/prometheus/client_golang v1.23.2
 	github.com/spf13/cobra v1.10.2
 	github.com/stellar/go-stellar-sdk v0.9.1-0.20261118131054-35ebe09ed33c
