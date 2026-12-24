@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "./dist-test",
+    "types": ["jest", "node"],
+    "paths": {}
+  },
+  "include": [
+    "src/**/*",
+    "tests/**/*",
+    "erst-ui/src/**/*"
+  ]
+}
